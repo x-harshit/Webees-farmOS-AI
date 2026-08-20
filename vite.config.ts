@@ -22,7 +22,7 @@ function expressApiPlugin(): Plugin {
         res.sendFile(zipPath);
       });
 
-      const GEMINI_KEY = process.env.GEMINI_API_KEY || "AQ.Ab8RN6KaRoZWaj-CPfev8fj1Up-l06OVoufLJfztDlHSoKZcWg";
+      const GEMINI_KEY = process.env.GEMINI_API_KEY || "use your API key here";
       const ai = new GoogleGenAI({ apiKey: GEMINI_KEY });
 
       async function callGeminiWithFallback(ai: GoogleGenAI, contents: any[]) {
@@ -179,7 +179,7 @@ Return a valid JSON object with the following exact keys:
 }
 
 export default defineConfig(() => {
-  const geminiApiKey = process.env.GEMINI_API_KEY || "AQ.Ab8RN6KaRoZWaj-CPfev8fj1Up-l06OVoufLJfztDlHSoKZcWg";
+  const geminiApiKey = process.env.GEMINI_API_KEY || "use your API key here";
   return {
     base: './',
     plugins: [react(), tailwindcss(), expressApiPlugin()],
