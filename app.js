@@ -1,5 +1,4 @@
 // AI FarmOS - Plant Leaf Symptom & Disease Classifier Engine
-// AI FarmOS - Plant Leaf Symptom & Disease Classifier Engine
 
 document.addEventListener('DOMContentLoaded', () => {
 
